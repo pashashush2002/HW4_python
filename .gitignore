@@ -3,3 +3,4 @@
 hh_ru.csv
 llm_logs.db
 .vscode/
+utils/__pycache__/

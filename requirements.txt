@@ -1,0 +1,12 @@
+streamlit>=1.35.0
+openai>=1.30.0
+pandas>=2.2.0
+numpy>=1.26.0
+scipy>=1.13.0
+statsmodels>=0.14.0
+plotly>=5.22.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+folium>=0.16.0
+streamlit-folium>=0.20.0
+python-dotenv>=1.0.1
